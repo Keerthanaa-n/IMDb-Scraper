@@ -17,3 +17,4 @@ Python-Core scripting
 Selenium WebDriver-	Browser automation and scraping
 Chrome WebDriver-	Rendering pages for Selenium
 Pandas	Data- formatting and exporting to CSV
+
